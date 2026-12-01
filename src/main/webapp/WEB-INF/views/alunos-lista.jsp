@@ -19,6 +19,7 @@
     <nav>
         <a class="btn" href="${pageContext.request.contextPath}/alunos?acao=novo">Novo aluno</a>
         <a class="btn secundario" href="${pageContext.request.contextPath}/">Início</a>
+        <a class="btn secundario" href="${pageContext.request.contextPath}/logout">Sair</a>
     </nav>
 
     <% if (request.getAttribute("erro") != null) { %>
